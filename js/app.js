@@ -640,9 +640,10 @@ function registerSW() {
       });
     });
   }).catch(() => {});
-  let reloaded = false;
+  // reload only when an update replaces a running version (not on the very first visit)
+  let reloaded = !navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener("controllerchange", () => {
-    if (reloaded || !navigator.serviceWorker.controller) return;
+    if (reloaded) return;
     reloaded = true;
     location.reload();
   });
