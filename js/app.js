@@ -492,7 +492,7 @@ function viewAbout() {
     for (const a of A.content.art[id]) arts.push(t("about.art_item", { title: a.title, artist: a.artist, date: a.date }));
   const text = t("about.body", { v: A.content.version, art: arts.join("\n") });
   root.innerHTML = `<main class="page reading">${bar(t("about.title"), "#/settings")}
-    <article class="prose about"><p class="pre">${esc(text)}</p><p>${esc(t("about.web"))}</p></article></main>`;
+    <article class="prose about"><p class="pre">${esc(text)}</p><p>${esc(t("about.web"))}</p><p><a href="privacy.html">${esc(t("about.privacy"))}</a></p></article></main>`;
 }
 
 // ---------------------------------------------------------------- the book

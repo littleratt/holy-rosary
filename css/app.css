@@ -103,10 +103,11 @@ button { font: inherit; color: inherit; }
 .label { margin: 0 0 0.25rem; color: var(--gold); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
 .today-card h2 { font-size: 1.7rem; margin-bottom: 0.8rem; }
 .mysteries { margin: 0 0 1.3rem; padding: 0; list-style: none; counter-reset: m; }
-.mysteries li { counter-increment: m; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.6rem; padding: 0.4rem 0; border-top: 1px solid var(--line); }
-.mysteries li::before { content: counter(m); width: 1.4rem; color: var(--gold); font-family: var(--serif); font-weight: 700; }
+.mysteries li { counter-increment: m; display: grid; grid-template-columns: 1.4rem 1fr auto; align-items: baseline; gap: 0 0.6rem; padding: 0.4rem 0; border-top: 1px solid var(--line); }
+.mysteries li::before { content: counter(m); color: var(--gold); font-family: var(--serif); font-weight: 700; }
 .mysteries .mt { font-family: var(--serif); font-size: 1.08rem; }
-.mysteries .fr { margin-left: auto; color: var(--muted); font-size: 0.85rem; font-style: italic; }
+.mysteries .fr { color: var(--muted); font-size: 0.85rem; font-style: italic; text-align: right; }
+@media (max-width: 480px) { .mysteries li { grid-template-columns: 1.4rem 1fr; } .mysteries .fr { grid-column: 2; text-align: left; } }
 .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 .actions .primary { flex: 1 1 12rem; }
 .stats { text-align: center; padding: 1.4rem 0 0.4rem; }
