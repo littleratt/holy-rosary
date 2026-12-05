@@ -18,10 +18,13 @@ Then open http://localhost:8765. It has to be served over http(s) because openin
 not allow modules or the service worker. To try it on a phone on the same Wi-Fi, use `--bind 0.0.0.0` and open
 your computer's IP address. Offline mode and "Add to Home Screen" need HTTPS on any address other than localhost.
 
-## Publish it
+## Where it lives
 
-Upload the whole `pwa/` folder to any static host: GitHub Pages, Netlify, Cloudflare Pages, or any web server. All
-paths are relative, so a sub-folder works too.
+**https://holyrosary.faith**, served by GitHub Pages from this repo (branch `main`, root). The `CNAME` file holds
+the domain. DNS at Namecheap: four `A` records for `@` (185.199.108–111.153) and `CNAME www → littleratt.github.io`.
+Pushing to `main` publishes.
+
+All paths are relative, so the folder also works on any other static host or in a sub-folder.
 
 ## Rebuild after changes
 
