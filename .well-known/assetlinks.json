@@ -1,11 +1,13 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "faith.holyrosary.app",
       "sha256_cert_fingerprints": [
-        "B1:CF:5F:E6:5E:26:4A:A1:BE:55:7E:02:83:3B:01:68:5F:87:00:F9:01:30:D8:04:DA:B4:F8:9A:A9:B8:20:D5"
+        "3F:05:7E:02:27:CD:2D:86:60:15:3D:B7:91:1F:E4:0E:3C:22:EA:E8:57:95:97:5A:F6:6D:82:54:37:77:62:7A"
       ]
     }
   }
