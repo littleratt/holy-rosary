@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "faith.holyrosary.app",
       "sha256_cert_fingerprints": [
-        "3F:05:7E:02:27:CD:2D:86:60:15:3D:B7:91:1F:E4:0E:3C:22:EA:E8:57:95:97:5A:F6:6D:82:54:37:77:62:7A"
+        "3F:05:7E:02:27:CD:2D:86:60:15:3D:B7:91:1F:E4:0E:3C:22:EA:E8:57:95:97:5A:F6:6D:82:54:37:77:62:7A",
+        "8A:D0:3C:D3:67:BB:6D:BA:E2:D4:C9:8A:7A:64:20:2A:2D:27:16:EA:E5:E8:48:45:E2:49:0F:2A:6B:19:FF:EA"
       ]
     }
   }
